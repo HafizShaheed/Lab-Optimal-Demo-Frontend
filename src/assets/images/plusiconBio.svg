@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25">
+  <g id="plusiconBio" transform="translate(-1715 -898.766)">
+    <g id="Component_124_2" data-name="Component 124 – 2" transform="translate(1715 898.766)">
+      <g id="Rectangle_6841" data-name="Rectangle 6841" fill="none" stroke="#4f6367" stroke-width="1.5">
+        <rect width="25" height="25" rx="3" stroke="none"/>
+        <rect x="0.75" y="0.75" width="23.5" height="23.5" rx="2.25" fill="none"/>
+      </g>
+      <line id="Line_370" data-name="Line 370" y2="13" transform="translate(12.5 6)" fill="none" stroke="#4f6367" stroke-linecap="round" stroke-width="1.5"/>
+      <line id="Line_371" data-name="Line 371" x2="13" transform="translate(6 12.5)" fill="none" stroke="#4f6367" stroke-linecap="round" stroke-width="1.5"/>
+    </g>
+  </g>
+</svg>
